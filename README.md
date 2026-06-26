@@ -7,3 +7,8 @@
 - git add：把檔案放進「準備存檔」的箱子
 - git commit：正式存檔
 - git push：上傳到 GitHub
+- git status / git diff：上傳前先看自己改了什麼
+
+## 關於我
+- 我是 cliff，正在學 Git 🌱
+- 這是我第二次練習存檔上傳，越來越上手了！
